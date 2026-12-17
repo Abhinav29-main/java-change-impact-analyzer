@@ -1,4 +1,4 @@
-# Java Change Impact Analyzer
+﻿# Java Change Impact Analyzer
 
 Local CLI that estimates downstream Java source and test impact from changed files. It parses Java with [JavaParser](https://javaparser.org/) and builds a source-file dependency graph from imports and syntactic type/name references. It does **not** resolve Java symbols like javac or claim full semantic analysis.
 
